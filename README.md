@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Radif Zuhayer 👋</h1>
 <p align="center">
-  <b>Aspiring Data Scientist | Python Learner | AI & Data Analytics</b><br>
+  <b>Aspiring Data Scientist | | AI & Data Analytics</b><br>
   <b>Bangladesh</b> · Building a future in data science and artificial intelligence
 </p>
 
