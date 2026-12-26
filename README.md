@@ -27,15 +27,15 @@ I'm **Radif Zuhayer**, an aspiring Data Scientist from **Bangladesh** with a pas
 
 I'm currently learning through recognised universities, technology companies, and AI organisations. All programmes listed below are **in progress** unless otherwise noted.
 
-| Organisation | Programme / Focus | Status |
-|--------------|-------------------|--------|
-| 🎓 Harvard University | CS50x & CS50P — Intro to Computer Science & Programming with Python | In Progress |
-| 🔵 Google | Technology, AI and Data learning programmes | In Progress |
-| 🟦 IBM | Data Science, AI and programming certifications | In Progress |
-| 🟦 Microsoft | AI, Cloud, Data and Technology programmes | In Progress |
-| 🤖 OpenAI | AI learning and educational resources | In Progress |
-| 🧠 Anthropic | AI learning and educational resources | In Progress |
-| 🏢 Other Recognised Organisations | To be added as learning progresses | Planned |
+| Organisation | Programme / Focus | 
+|--------------|-------------------|
+| 🎓 Harvard University | CS50x & CS50P — Intro to Computer Science & Programming with Python | 
+| 🔵 Google | Technology, AI and Data learning programmes | 
+| 🟦 IBM | Data Science, AI and programming certifications |
+| 🟦 Microsoft | AI, Cloud, Data and Technology programmes | 
+| 🤖 OpenAI | AI learning and educational resources | 
+| 🧠 Anthropic | AI learning and educational resources | 
+| 🏢 Other Recognised Organisations | To be added as learning progresses 
 
 ---
 
@@ -77,8 +77,8 @@ Coming Soon — I'm currently focused on building strong foundations. Real proje
   <a href="https://github.com/radifzuhayer-oss" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-radifzuhayer--oss-181717?logo=github&logoColor=white&style=for-the-badge" />
   </a>
-  <a href="mailto:radif@example.com">
-    <img src="https://img.shields.io/badge/Email-radif@example.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
+  <a href="mailto:radifzuhayer@example.com">
+    <img src="https://img.shields.io/badge/Email-radifzuhayer@example.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
   </a>
 </p>
 
