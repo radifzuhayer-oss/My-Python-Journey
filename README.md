@@ -1,90 +1,30 @@
-<h1 align="center">Hi, I'm Radif Zuhayer 👋</h1>
-<p align="center">
-  <b>Aspiring Data Scientist | | AI & Data Analytics</b><br>
-  <b>Bangladesh</b> · Building a future in data science and artificial intelligence
-</p>
+# Hi there, I'm Radif Zuhayer 👋
 
-<p align="center">
-  <a href="https://github.com/radifzuhayer-oss" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-radifzuhayer--oss-181717?logo=github&logoColor=white&style=for-the-badge" alt="GitHub profile">
-  </a>
-</p>
+**Data Scientist & Python Specialist** based in Bangladesh, focused on data analytics, automated scraping pipelines, and custom interactive dashboards.
 
 ---
 
-## 👨‍💻 About Me
+### 🛠️ Technical Toolbox
 
-I'm **Radif Zuhayer**, an aspiring Data Scientist from **Bangladesh** with a passion for Python, AI, and data analytics.
-
-🎓 **Education:** HSC Science Group — Completed 2026  
-💻 **Currently Learning:** Python programming, data manipulation, machine learning fundamentals  
-📍 **Location:** Bangladesh  
-🔗 **GitHub:** [github.com/radifzuhayer-oss](https://github.com/radifzuhayer-oss)
-
----
-
-## 📚 Learning Journey
-
-I'm currently learning through recognised universities, technology companies, and AI organisations. All programmes listed below are **in progress** unless otherwise noted.
-
-| Organisation | Programme / Focus | 
-|--------------|-------------------|
-| 🎓 Harvard University | CS50x & CS50P — Intro to Computer Science & Programming with Python | 
-| 🔵 Google | Technology, AI and Data learning programmes | 
-| 🟦 IBM | Data Science, AI and programming certifications |
-| 🟦 Microsoft | AI, Cloud, Data and Technology programmes | 
-| 🤖 OpenAI | AI learning and educational resources | 
-| 🧠 Anthropic | AI learning and educational resources | 
-| 🏢 Other Recognised Organisations | To be added as learning progresses 
+- **Languages:** Python, SQL, HTML5/CSS3
+- **Data & Analytics:** Pandas, NumPy, Data Cleaning, Statistical Analysis
+- **Scraping & Automation:** Beautiful Soup, Requests, ETL Pipelines
+- **Visualization & Apps:** Streamlit, Plotly, Matplotlib, Seaborn
+- **Tools & Workflow:** Git, GitHub, VS Code, Jupyter Notebooks
 
 ---
 
-## 🏆 Certifications
+### 🎓 Continuous Learning & Credentials
 
-I believe in verifying every credential. Below are the certificates I have earned:
-
-| Certificate | Organisation | Credential |
-|-------------|--------------|------------|
-| Claude Code 101 | Anthropic (Claude Academy) | [View Certificate](https://github.com/radifzuhayer-oss/radifzuhayer-oss/blob/main/certificates/claude-academy-badge-claude-code-101.pdf) |
-| Building Effective Human-Agent Teams | Anthropic (Claude Academy) | [View Certificate](https://github.com/radifzuhayer-oss/radifzuhayer-oss/blob/main/certificates/claude-academy-badge-building-effective-human-agent-teams.pdf) |
-
-> 📁 *Certificate PDFs are stored in the `/certificates` folder of this profile repository.*
+- **Harvard CS50:** Computer Science & Programming Fundamentals *(In Progress)*
+- **IBM / Google Data Analytics Professional Certificates** *(In Progress)*
+- **Anthropic Claude Academy:** Claude Code 101 & Building Effective Human-Agent Teams
 
 ---
 
-## 🛠 Skills
+### 📬 Connect & Collaborate
 
-### Foundational
-`Python Programming` `Data Structures & Algorithms` `Basic Statistics` `Git & Version Control` `HTML & CSS`
+- **Email:** [radifzuhayer@gmail.com](mailto:radifzuhayer@gmail.com)
+- **Portfolio:** https://github.com/radifzuhayer-oss
+- **Availability:** Open for Remote Contracts & Part-Time Roles (10–15 hrs/week)
 
-### Developing
-`Machine Learning Basics` `Data Visualisation` `SQL & Database Queries` `Pandas & NumPy` `Problem Solving`
-
-### Planned
-`Deep Learning` `Advanced NLP` `Big Data Technologies` `Cloud Platforms (AWS/Azure)` `Production ML Pipelines`
-
----
-
-## 🚀 Projects
-
-Coming Soon — I'm currently focused on building strong foundations. Real projects will be added here as they are completed.
-
----
-
-## 📫 Contact
-
-<p align="left">
-  <a href="https://github.com/radifzuhayer-oss" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-radifzuhayer--oss-181717?logo=github&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="mailto:radifzuhayer@example.com">
-    <img src="https://img.shields.io/badge/Email-radifzuhayer@example.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Built with care for my data science journey</i><br>
-  © 2026 Radif Zuhayer
-</p>
